@@ -11,7 +11,11 @@ from pathlib import Path
 # 1. CONFIGURATION
 # ==================================================
 
-MODEL_PATH = Path(__file__).parent / "face_landmarker.task"
+MODEL_PATH = (
+    Path(__file__).resolve().parents[1]
+    / "1_face_landmarks"
+    / "face_landmarker.task"
+)
 
 CAMERA_ID = 0
 
